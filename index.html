@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mathématiques Spécialité — Terminale Générale</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,600;0,700;1,300;1,600&family=Space+Mono:wght@400;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ══════ HEADER ══════ -->
+<header>
+  <div>
+    <div class="eyebrow">Spécialité Mathématiques</div>
+    <h1>Terminale<br><strong>Générale</strong></h1>
+    <div class="header-meta">
+      <a class="prog-pill" href="https://eduscol.education.gouv.fr/sites/default/files/document/spe246annexe1158907pdf-84159.pdf" target="_blank" rel="noopener">
+        <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+        Programme officiel BO
+      </a>
+    </div>
+  </div>
+  <div class="header-counts">
+    <div class="count-item">
+      <span class="count-num">15</span>
+      <span class="count-label">Applications</span>
+    </div>
+    <div class="count-item">
+      <span class="count-num">4</span>
+      <span class="count-label">Domaines</span>
+    </div>
+  </div>
+</header>
+
+<!-- ══════ DOMAIN NAV ══════ -->
+<nav class="domain-strip">
+  <a class="domain-tab alg" href="#algebre"><span class="pip" style="background:var(--alg)"></span>Algèbre &amp; Géométrie</a>
+  <a class="domain-tab ana" href="#analyse"><span class="pip" style="background:var(--ana)"></span>Analyse</a>
+  <a class="domain-tab prob" href="#probabilites"><span class="pip" style="background:var(--prob)"></span>Probabilités</a>
+</nav>
+
+<!-- ══════ MAIN ══════ -->
+<main>
+
+  <!-- ALGEBRE ET GÉOMÉTRIE -->
+  <section class="domain d-geo fade-in" id="algebre">
+    <div class="domain-header">
+      <div class="domain-num">I</div>
+      <div class="domain-info">
+        <div class="domain-tag">Domaine · Algèbre et géométrie</div>
+        <div class="domain-title">Algèbre et géométrie</div>
+        <div class="domain-desc">Combinatoire, vecteurs, droites, plans, orthogonalité, distances et représentations analytiques de l'espace.</div>
+      </div>
+    </div>
+    <div class="cards">
+      <a class="card" href="https://lgsp.github.io/term-01-comb-claude/" target="_blank" rel="noopener">
+        <div class="card-inner">
+          <div class="card-id">APP 01</div>
+          <div class="card-title">Combinatoire et dénombrement</div>
+          <div class="card-desc">Principes de comptage, arrangements, permutations, combinaisons et coefficients binomiaux.</div>
+          <div class="card-pills"><span class="pill">Combinaisons</span><span class="pill">Permutations</span><span class="pill">Binomial</span></div>
+        </div>
+        <div class="card-foot"><span>lgsp.github.io</span><span class="arrow">→</span></div>
+      </a>
+      <a class="card" href="https://lgsp.github.io/term-02-mvdpe-claude/" target="_blank" rel="noopener">
+        <div class="card-inner">
+          <div class="card-id">APP 02</div>
+          <div class="card-title">Manipulation des vecteurs, droites et plans</div>
+          <div class="card-desc">Vecteurs de l'espace, repère, équations de droites et de plans, positions relatives, coplanarité.</div>
+          <div class="card-pills"><span class="pill">Vecteurs</span><span class="pill">Droites</span><span class="pill">Plans</span><span class="pill">Repère</span></div>
+        </div>
+        <div class="card-foot"><span>lgsp.github.io</span><span class="arrow">→</span></div>
+      </a>
+      <a class="card" href="https://lgsp.github.io/term-03-ode-claude/" target="_blank" rel="noopener">
+        <div class="card-inner">
+          <div class="card-id">APP 03</div>
+          <div class="card-title">Orthogonalité et distances dans l'espace</div>
+          <div class="card-desc">Vecteur normal, plans perpendiculaires, distance d'un point à un plan, distance entre droites.</div>
+          <div class="card-pills"><span class="pill">Orthogonalité</span><span class="pill">Distances</span><span class="pill">Vecteur normal</span></div>
+        </div>
+        <div class="card-foot"><span>lgsp.github.io</span><span class="arrow">→</span></div>
+      </a>
+      <a class="card" href="https://lgsp.github.io/term-04-rpec-claude/" target="_blank" rel="noopener">
+        <div class="card-inner">
+          <div class="card-id">APP 04</div>
+          <div class="card-title">Représentations paramétriques et équations cartésiennes</div>
+          <div class="card-desc">Équations paramétriques de droites et de plans, passage aux équations cartésiennes et applications.</div>
+          <div class="card-pills"><span class="pill">Paramétrique</span><span class="pill">Cartésien</span><span class="pill">Intersection</span></div>
+        </div>
+        <div class="card-foot"><span>lgsp.github.io</span><span class="arrow">→</span></div>
+      </a>
+    </div>
+  </section>
+
+  <!-- ANALYSE -->
+  <section class="domain d-alg fade-in" id="analyse">
+    <div class="domain-header">
+      <div class="domain-num">II</div>
+      <div class="domain-info">
+        <div class="domain-tag">Domaine · Analyse</div>
+        <div class="domain-title">Suites, Limites &amp; Dérivation</div>
+        <div class="domain-desc">Comportement asymptotique des suites et fonctions, compléments sur la dérivation et continuité, fonctions transcendantes, primitives, équations différentielles, intégrales.</div>
+      </div>
+    </div>
+    <div class="cards">
+      
+      <a class="card" href="https://lgsp.github.io/term-05-suites-claude/" target="_blank" rel="noopener">
+        <div class="card-inner">
+          <div class="card-id">APP 05</div>
+          <div class="card-title">Suites</div>
+          <div class="card-desc">Limites de suites, suites monotones, théorèmes de convergence, suites récurrentes et comportement asymptotique.</div>
+          <div class="card-pills"><span class="pill">Limites</span><span class="pill">Convergence</span><span class="pill">Récurrence</span></div>
+        </div>
+        <div class="card-foot"><span>lgsp.github.io</span><span class="arrow">→</span></div>
+      </a>
+      <a class="card" href="https://lgsp.github.io/term-06-lf-claude/" target="_blank" rel="noopener">
+        <div class="card-inner">
+          <div class="card-id">APP 06</div>
+          <div class="card-title">Limites des fonctions</div>
+          <div class="card-desc">Limites en ±∞ et en un point, formes indéterminées, asymptotes, théorèmes de comparaison.</div>
+          <div class="card-pills"><span class="pill">Limites</span><span class="pill">Asymptotes</span><span class="pill">Comparaison</span></div>
+        </div>
+        <div class="card-foot"><span>lgsp.github.io</span><span class="arrow">→</span></div>
+      </a>
+      <a class="card" href="https://lgsp.github.io/term-07-cd-claude/" target="_blank" rel="noopener">
+        <div class="card-inner">
+          <div class="card-id">APP 07</div>
+          <div class="card-title">Compléments sur la dérivation</div>
+          <div class="card-desc">Dérivées des fonctions composées, théorème de la bijection, convexité et points d'inflexion.</div>
+          <div class="card-pills"><span class="pill">Composée</span><span class="pill">Convexité</span><span class="pill">Bijection</span></div>
+        </div>
+        <div class="card-foot"><span>lgsp.github.io</span><span class="arrow">→</span></div>
+      </a>
+      <a class="card" href="https://lgsp.github.io/term-08-cfvr-claude/" target="_blank" rel="noopener">
+        <div class="card-inner">
+          <div class="card-id">APP 08</div>
+          <div class="card-title">Continuité des fonctions d'une variable réelle</div>
+          <div class="card-desc">Théorème des valeurs intermédiaires, continuité et dérivabilité, prolongement par continuité.</div>
+          <div class="card-pills"><span class="pill">TVI</span><span class="pill">Continuité</span><span class="pill">Dérivabilité</span></div>
+        </div>
+        <div class="card-foot"><span>lgsp.github.io</span><span class="arrow">→</span></div>
+      </a>
+      <a class="card" href="https://lgsp.github.io/term-09-fln-claude/" target="_blank" rel="noopener">
+        <div class="card-inner">
+          <div class="card-id">APP 09</div>
+          <div class="card-title">Fonction logarithme</div>
+          <div class="card-desc">Définition, propriétés algébriques, dérivée, variations et croissances comparées avec les puissances.</div>
+          <div class="card-pills"><span class="pill">Logarithme</span><span class="pill">ln</span><span class="pill">Croissances comparées</span></div>
+        </div>
+        <div class="card-foot"><span>lgsp.github.io</span><span class="arrow">→</span></div>
+      </a>
+      <a class="card" href="https://lgsp.github.io/term-10-fsc-claude/" target="_blank" rel="noopener">
+        <div class="card-inner">
+          <div class="card-id">APP 10</div>
+          <div class="card-title">Fonctions sinus et cosinus</div>
+          <div class="card-desc">Propriétés, dérivées, équations trigonométriques, représentations graphiques et applications.</div>
+          <div class="card-pills"><span class="pill">sin</span><span class="pill">cos</span><span class="pill">Équations trig.</span></div>
+        </div>
+        <div class="card-foot"><span>lgsp.github.io</span><span class="arrow">→</span></div>
+      </a>
+      <a class="card" href="https://lgsp.github.io/term-11-ed-claude/" target="_blank" rel="noopener">
+        <div class="card-inner">
+          <div class="card-id">APP 11</div>
+          <div class="card-title">Primitives &amp; équations différentielles</div>
+          <div class="card-desc">Primitives de fonctions usuelles, équations y' = ay et y' = ay + b, conditions initiales.</div>
+          <div class="card-pills"><span class="pill">Primitives</span><span class="pill">Équation diff.</span><span class="pill">Condition initiale</span></div>
+        </div>
+        <div class="card-foot"><span>lgsp.github.io</span><span class="arrow">→</span></div>
+      </a>
+      <a class="card" href="https://lgsp.github.io/term-12-ci-claude/" target="_blank" rel="noopener">
+        <div class="card-inner">
+          <div class="card-id">APP 12</div>
+          <div class="card-title">Calcul intégral</div>
+          <div class="card-desc">Intégrale d'une fonction continue, théorème fondamental, IPP, changement de variable, valeur moyenne et aires.</div>
+          <div class="card-pills"><span class="pill">Intégrale</span><span class="pill">IPP</span><span class="pill">Valeur moyenne</span><span class="pill">Aires</span></div>
+        </div>
+        <div class="card-foot"><span>lgsp.github.io</span><span class="arrow">→</span></div>
+      </a>
+    </div>
+  </section>
+
+  <!-- PROBABILITÉS -->
+  <section class="domain d-prob fade-in" id="probabilites">
+    <div class="domain-header">
+      <div class="domain-num">III</div>
+      <div class="domain-info">
+        <div class="domain-tag">Domaine · Probabilités &amp; Statistiques</div>
+        <div class="domain-title">Probabilités</div>
+        <div class="domain-desc">Schéma de Bernoulli, variables aléatoires, loi des grands nombres et concentration.</div>
+      </div>
+    </div>
+    <div class="cards">
+      <a class="card" href="https://lgsp.github.io/term-13-sblb-claude/" target="_blank" rel="noopener">
+        <div class="card-inner">
+          <div class="card-id">APP 13</div>
+          <div class="card-title">Succession d'épreuves indépendantes &amp; schéma de Bernoulli</div>
+          <div class="card-desc">Épreuves de Bernoulli, loi binomiale B(n, p), espérance, variance et applications.</div>
+          <div class="card-pills"><span class="pill">Bernoulli</span><span class="pill">Loi binomiale</span><span class="pill">Indépendance</span></div>
+        </div>
+        <div class="card-foot"><span>lgsp.github.io</span><span class="arrow">→</span></div>
+      </a>
+      <a class="card" href="https://lgsp.github.io/term-14-sva-claude/" target="_blank" rel="noopener">
+        <div class="card-inner">
+          <div class="card-id">APP 14</div>
+          <div class="card-title">Sommes de variables aléatoires</div>
+          <div class="card-desc">Espérance et variance d'une somme, variables indépendantes, convergence de la moyenne empirique.</div>
+          <div class="card-pills"><span class="pill">Espérance</span><span class="pill">Variance</span><span class="pill">Sommes</span></div>
+        </div>
+        <div class="card-foot"><span>lgsp.github.io</span><span class="arrow">→</span></div>
+      </a>
+      <a class="card" href="https://lgsp.github.io/term-15-clgn-claude/" target="_blank" rel="noopener">
+        <div class="card-inner">
+          <div class="card-id">APP 15</div>
+          <div class="card-title">Concentration &amp; loi des grands nombres</div>
+          <div class="card-desc">Inégalité de Markov, concentration, loi faible des grands nombres et convergence en probabilité.</div>
+          <div class="card-pills"><span class="pill">Markov</span><span class="pill">Concentration</span><span class="pill">Grands nombres</span></div>
+        </div>
+        <div class="card-foot"><span>lgsp.github.io</span><span class="arrow">→</span></div>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<!-- ══════ FOOTER QR ══════ -->
+<footer>
+  <div class="footer-top">
+    <div>
+      <div class="footer-heading">QR Codes</div>
+      <div class="footer-sub">Scannez pour ouvrir sur mobile</div>
+    </div>
+    <div class="legend">
+      <div class="legend-item"><span class="legend-dot" style="background:var(--geo)"></span>Géométrie</div>
+      <div class="legend-item"><span class="legend-dot" style="background:var(--alg)"></span>Algèbre / Analyse I</div>
+      <div class="legend-item"><span class="legend-dot" style="background:var(--ana)"></span>Analyse II</div>
+      <div class="legend-item"><span class="legend-dot" style="background:var(--prob)"></span>Probabilités</div>
+    </div>
+  </div>
+
+  <div class="qr-grid" id="qr-grid"></div>
+
+  <div class="footer-bottom">
+    <span>Mathématiques Spécialité · Terminale Générale · Programme BO</span>
+    <a href="https://eduscol.education.gouv.fr/sites/default/files/document/spe246annexe1158907pdf-84159.pdf" target="_blank" rel="noopener">Programme officiel ↗</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
